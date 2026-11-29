@@ -56,7 +56,7 @@
   - [ ] Submit the presentation as a PDF file.
 - [ ] Submit a reflection journal as a PDF file.
 - [ ] Upload all files to a GitHub repository.
-- [ ] Name the repository: YOURGroup_NAME_ML_ITAI1371_14599_FINAL
+- [x] Name the repository: YOURGroup_NAME_ML_ITAI1371_14599_FINAL
 
 ## Links
 Presentation Slides: [https://docs.google.com/presentation/d/1JRboulF_njB9CuRkD3uw4FMWyGolZmkh_6l64VKUBuA/edit?usp=sharing](https://docs.google.com/presentation/d/1JRboulF_njB9CuRkD3uw4FMWyGolZmkh_6l64VKUBuA/edit?usp=sharing)
