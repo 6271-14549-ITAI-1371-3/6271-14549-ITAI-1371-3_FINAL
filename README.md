@@ -54,7 +54,7 @@
 - [x] Submit a written report describing the complete methodology and analysis as a PDF file.
 - [x] Create a presentation deck with a maximum of four slides.
   - [x] Submit the presentation as a PDF file.
-- [ ] Submit a reflection journal as a PDF file.
+- [x] Submit a reflection journal as a PDF file.
 - [x] Upload all files to a GitHub repository.
 - [x] Name the repository: YOURGroup_NAME_ML_ITAI1371_14599_FINAL
 
