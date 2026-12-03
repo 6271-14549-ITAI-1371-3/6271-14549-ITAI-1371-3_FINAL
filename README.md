@@ -36,8 +36,8 @@
 - [x] Create a voting classifier or average the predictions from the three best-performing models.
 - [x] Evaluate the ensemble model on the validation set.
 - [x] Evaluate the ensemble model on the test set.
-- [ ] Run a Bayesian ensemble model.
-- [ ] Compare the Bayesian ensemble predictions with the voting or averaged predictions.
+- [x] Run a Bayesian ensemble model.
+- [x] Compare the Bayesian ensemble predictions with the voting or averaged predictions.
 
 ### Submit Deliverables — 25 Points
 
@@ -45,17 +45,17 @@
 - [x] Submit the Jupyter Notebook containing the code.
 - [x]  Submit the dataset as a CSV file.
   - [x] If the dataset is too large, provide its URL.
-- [ ] Create a comparison table containing validation and test metrics for all models.
-  - [ ] Follow the guidelines in `ModelDiscussionGuidelines.xlsx`.
-  - [ ] Submit the comparison table as a PDF file.
-- [ ] Include validation-versus-test plots as part of the code.
-- [ ] Analyze which model performed best and which performed worst.
-- [ ] Explain why the models performed differently.
-- [ ] Submit a written report describing the complete methodology and analysis as a PDF file.
-- [ ] Create a presentation deck with a maximum of four slides.
-  - [ ] Submit the presentation as a PDF file.
+- [x] Create a comparison table containing validation and test metrics for all models.
+  - [x] Follow the guidelines in `ModelDiscussionGuidelines.xlsx`.
+  - [x] Submit the comparison table as a PDF file.
+- [x] Include validation-versus-test plots as part of the code.
+- [x] Analyze which model performed best and which performed worst.
+- [x] Explain why the models performed differently.
+- [x] Submit a written report describing the complete methodology and analysis as a PDF file.
+- [x] Create a presentation deck with a maximum of four slides.
+  - [x] Submit the presentation as a PDF file.
 - [ ] Submit a reflection journal as a PDF file.
-- [ ] Upload all files to a GitHub repository.
+- [x] Upload all files to a GitHub repository.
 - [x] Name the repository: YOURGroup_NAME_ML_ITAI1371_14599_FINAL
 
 ## Links
